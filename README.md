@@ -8,6 +8,18 @@ Torn edges, creases, peeling emulsion, water stains, fading. What I keep is the 
 
 That sample is a public-domain archive scan, damage only, faces untouched. I show this one rather than a customer's photograph because the photographs I am sent stay private.
 
+### What "damage only" means, in numbers
+
+| Before | After |
+| --- | --- |
+| ![100% crop of the sky, dust and scratches visible](https://raw.githubusercontent.com/leanneleybourne192-lang/Hugo/main/docs/sumter-sky-before.png) | ![the same crop, those marks gone, nothing added](https://raw.githubusercontent.com/leanneleybourne192-lang/Hugo/main/docs/sumter-sky-after.png) |
+
+That is a 100% crop of a different public-domain scan: a wet-collodion print of the 1865 flag-raising at Fort Sumter, from Wikimedia Commons. Dust, spots and scratches on the sky on the left. On the right, those marks gone and nothing put in their place.
+
+The count, on the full 4409 x 4877 scan: 22,874 pixels repaired, 0.11% of the frame. Every other pixel in the delivered file is identical to the original. No figure, face, rope, mast or lettering was redrawn, cloned or smoothed.
+
+What I left alone, on purpose: the motion blur in the crowd, because that is the exposure and not the print, and the fading across the whole plate, because evening that out would change every tone in the photograph. Spots the detector missed are still there. A clean-up is not a repaint, and I would rather leave a mark than invent one.
+
 ## How it works
 
 1. Send a photograph of the print: flat daylight, phone straight over it, no flash. A scan is fine too.
