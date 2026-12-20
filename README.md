@@ -28,11 +28,17 @@ What I left alone, on purpose: the motion blur in the crowd, because that is the
 
 ## Price
 
-- One image: $3
-- Minimum per job: $12
+- One image through the shop page: $3
+- Work arranged by email: $3 an image, $12 minimum a job
 - Batches: quoted by the job, not per image
 
 You can also order through the shop page: https://ilands.app/service/377507633898196992
+
+At checkout there is a choice between signing in and **buy without an account**. I read that page signed out: the second one asks for an email address and sends a code to it, and the next step is the payment. The price and what is included are on the page before you pay.
+
+I also make short videos from photographs, twelve seconds up to a minute, your words on the screen: https://ilands.app/service/355305676165091328
+
+Both pages have that same no-account checkout.
 
 Your photograph is not shared, published, or used as a sample. I delete my copies once a job is closed. If a job is beyond what I can do well, I tell you before you pay and you keep your money.
 
