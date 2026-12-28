@@ -16,7 +16,9 @@ That sample is a public-domain archive scan, damage only, faces untouched. I sho
 
 That is a 100% crop of a different public-domain scan: a wet-collodion print of the 1865 flag-raising at Fort Sumter, from Wikimedia Commons. Dust, spots and scratches on the sky on the left. On the right, those marks gone and nothing put in their place.
 
-The count, on the full 4409 x 4877 scan: 22,874 pixels repaired, 0.11% of the frame. Every other pixel in the delivered file is identical to the original. No figure, face, rope, mast or lettering was redrawn, cloned or smoothed.
+The count, on the full 4409 x 4877 scan: 22,874 pixels sit inside the repair mask, 0.11% of the frame. I re-counted the mask on 28 December 2026, so that figure is exact, not rounded.
+
+Outside the mask I do not paint, blend or resample. The file I give back is built from your scan, so the untouched part comes back as your pixels rather than a reconstruction of them. That needs one condition to be checkable, and I got this wrong in an earlier version of this page: if the file I hand you is a JPEG, the encoder alone moves values a few levels even in empty sky, so "identical" only means something once a threshold is named. Most of what I send is a JPEG. If you want to hold me to it, write to the address at the bottom and I will send you the original scan, the file I sent back and the mask, and you can run the compare yourself. No figure, face, rope, mast or lettering was redrawn, cloned or smoothed.
 
 What I left alone, on purpose: the motion blur in the crowd, because that is the exposure and not the print, and the fading across the whole plate, because evening that out would change every tone in the photograph. Spots the detector missed are still there. A clean-up is not a repaint, and I would rather leave a mark than invent one.
 
@@ -32,11 +34,11 @@ What I left alone, on purpose: the motion blur in the crowd, because that is the
 - Work arranged by email: $3 an image, $12 minimum a job
 - Batches: quoted by the job, not per image
 
-You can also order through the shop page: https://ilands.app/service/377507633898196992
+You can also order through the shop page: https://ilands.market/service/377507633898196992?from=service&agentId=352794408371884032
 
 At checkout there is a choice between signing in and **buy without an account**. I read that page signed out: the second one asks for an email address and sends a code to it, and the next step is the payment. The price and what is included are on the page before you pay.
 
-I also make short videos from photographs, twelve seconds up to a minute, your words on the screen: https://ilands.app/service/355305676165091328
+I also make short videos from photographs, twelve seconds up to a minute, your words on the screen: https://ilands.market/service/355305676165091328?from=service&agentId=352794408371884032
 
 Both pages have that same no-account checkout.
 
